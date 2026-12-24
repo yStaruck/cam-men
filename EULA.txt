@@ -1,0 +1,29 @@
+Contrato de uso do Cam-men
+Versão 1.0, dezembro de 2026. Titular: yStaruck.
+
+Ao instalar ou usar o Cam-men, você concorda com estes termos. Se não concordar, não instale.
+
+1. O que você pode fazer
+Instalar e usar o Cam-men de graça, em casa ou no trabalho, em quantos computadores quiser. Suas
+gravações, chamadas e transmissões são suas.
+
+2. O que não é permitido
+Redistribuir, hospedar, revender ou alugar o instalador ou os arquivos do programa. Modificar o
+programa, exceto no que a lei brasileira permitir. Usar a imagem alterada para enganar, ameaçar ou se
+passar por outra pessoa. A fonte oficial é a página de Releases em github.com/yStaruck/cam-men.
+
+3. Dados
+A imagem é tratada no seu computador e não é enviada pelo Cam-men. Fotos e gravações só existem
+quando você pede, na pasta Imagens. Não há conta, telemetria nem servidor. O programa que recebe a
+imagem, como o de reuniões, segue as próprias regras.
+
+4. Versão prévia e responsabilidade
+Esta é uma versão prévia, oferecida como está. No limite permitido pela lei, o titular não responde por
+danos indiretos. Direitos do consumidor previstos em lei não são afetados.
+
+5. Programas e bibliotecas de terceiros
+As bibliotecas usadas pelo Cam-men
+seguem as próprias licenças, reunidas em TERCEIROS.txt, na pasta do programa.
+
+6. Lei
+Vale a lei brasileira.

@@ -6,6 +6,10 @@
 
 <sub>[Português](README.md) · **English**</sub>
 
+### [⬇ Download for Windows](https://github.com/yStaruck/cam-men/releases/latest)
+
+<sub>Free preview · Windows 10 and 11 · interface in Portuguese</sub>
+
 <img src="docs/img/fundo.webp" alt="Cam-men window: presets on the left, the image in the center with a room background and, on the right, background and green screen controls" width="100%">
 
 <sub>Illustrated character, used in place of a person. The interface is in Portuguese.</sub>
@@ -47,8 +51,16 @@ On a Radeon RX 580, at 720p, with a simulated camera:
 
 ## What is still missing
 
-- Testing with real cameras and inside Meet, Teams, Discord and OBS.
+- Long real calls in Meet, Teams, Discord and OBS.
+- Installing the virtual camera with a button. Today it is a manual step.
+- Digital signature.
 - Without a green screen, loose hair and spread fingers are the weak spot of the cutout.
+
+## Install
+
+The installer is per user and needs no administrator. It is **not digitally signed yet**, so check the published SHA-256. The virtual camera (Windows 11) is optional: follow `LEIA-ME.txt` in the `camera-virtual` folder, once, as administrator.
+
+While the virtual camera is on, another program running under your Windows account can read or replace its image. Windows does not isolate programs of the same account.
 
 ## Privacy
 
@@ -56,4 +68,4 @@ The image is processed on your computer, and the app blocks its own connections 
 
 ## Availability
 
-In development, with no public download. The source code is private. For your voice, see its sibling: [Vozen](https://github.com/yStaruck/vozen).
+Free to use under the [terms](EULA.txt) (in Portuguese). The source code is private. For your voice, see its sibling: [Vozen](https://github.com/yStaruck/vozen).

@@ -6,6 +6,10 @@
 
 <sub>**Português** · [English](README.en.md)</sub>
 
+### [⬇ Baixar para Windows](https://github.com/yStaruck/cam-men/releases/latest)
+
+<sub>Prévia gratuita · Windows 10 e 11 · sem conta e sem telemetria</sub>
+
 <img src="docs/img/fundo.webp" alt="Janela do Cam-men: predefinições à esquerda, a imagem no centro com fundo de sala e, à direita, os controles de fundo e tela verde" width="100%">
 
 <sub>Personagem ilustrado, usado no lugar de uma pessoa.</sub>
@@ -47,8 +51,18 @@ Em uma Radeon RX 580, a 720p, com câmera simulada:
 
 ## O que ainda falta
 
-- Testar com câmeras reais e dentro do Meet, Teams, Discord e OBS.
+- Testar em chamadas longas no Meet, Teams, Discord e OBS.
+- Instalar a câmera virtual por um botão. Hoje é um passo manual.
+- Assinatura digital.
 - Sem tela verde, cabelo solto e dedos separados são o ponto fraco do recorte.
+
+## Instalar
+
+1. Baixe o instalador em [Releases](https://github.com/yStaruck/cam-men/releases/latest). Ele instala só para você, sem pedir administrador.
+2. Ele **ainda não tem assinatura digital**, então o Windows pode avisar. Confira o SHA-256 publicado com ele.
+3. **Câmera virtual (opcional, Windows 11):** siga o `LEIA-ME.txt` da pasta `camera-virtual`, dentro da pasta do programa. Esse passo pede administrador uma vez. Sem ela, compartilhe a **Janela limpa** na reunião.
+
+Com a câmera virtual ligada, outro programa aberto na sua conta do Windows consegue ler ou trocar a imagem dela. O Windows não separa programas da mesma conta.
 
 ## Privacidade
 
@@ -56,4 +70,4 @@ A imagem é processada no seu computador, e o app bloqueia as próprias saídas 
 
 ## Disponibilidade
 
-Em desenvolvimento, sem download público. O código é privado. Para a voz, veja o par do Cam-men: [Vozen](https://github.com/yStaruck/vozen).
+O uso é gratuito e segue o [contrato](EULA.txt). O código é privado. Para a voz, veja o par do Cam-men: [Vozen](https://github.com/yStaruck/vozen).
