@@ -1,71 +1,54 @@
 <div align="center">
 
-# Cam-men
+<img src="docs/img/topo-en.webp" alt="Cam-men: the room goes, your setup stays. The window shows the person, chair and desk intact in front of another background." width="100%">
 
-**Webcam studio for Windows: light, filters and background replacement, without sending your image to anyone.**
-
-<sub>[Português](README.md) · **English**</sub>
+**A webcam studio for meetings, classes and streams.**
 
 ### [⬇ Download for Windows](https://github.com/yStaruck/cam-men/releases/latest)
 
-<sub>Free preview · Windows 10 and 11 · interface in Portuguese</sub>
-
-<img src="docs/img/fundo.webp" alt="Cam-men window: presets on the left, the image in the center with a room background and, on the right, background and green screen controls" width="100%">
-
-<sub>Illustrated character, used in place of a person. The interface is in Portuguese.</sub>
+<sub>Free preview · Windows 10 and 11 · no account, no telemetry · interface in Portuguese · [Português](README.md)</sub>
 
 </div>
 
-## What it does
+<br>
 
-- **Background:** blur it, or replace it with an image or a color, with or without a green screen. The cutout runs on your PC.
-- **Image:** exposure, color, sharpness, noise reduction, skin and virtual light.
-- **Presets:** Natural, Meeting, Studio, Cinema, Night, Retro and Black and white, plus the ones you save.
-- **Framing:** zoom, position and an option to follow your face.
-- **Output:** photo, video, a clean window to share and a virtual camera on Windows 11.
+**The background goes, the chair doesn't.** Cam-men recognizes each object in the image. You, the chair, the desk and the keyboard stay; bed, wall and floor go. Want something else? Click the object.
 
-<details>
-<summary><b>Filters previewed on your own image</b></summary>
+<br>
 
-<img src="docs/img/filtros.webp" alt="Color filter panel, each with a preview, and the Cinema look applied" width="100%">
+<img src="docs/img/fundos-en.webp" alt="The same scene in three strips: original room, blurred room and an aurora background" width="100%">
 
-</details>
+**Blur, color, a scene or your own image.** Change the background without a green screen.
 
-<details>
-<summary><b>Before and after</b></summary>
+<br>
 
-<img src="docs/img/antes.webp" alt="Image split in the middle: green screen on the left and studio background on the right" width="100%">
+<img src="docs/img/filtros-en.webp" alt="Neon preset on, with a blue and pink light outline" width="100%">
 
-</details>
+**Eight ready-made moods.** From Reunião (meeting) to Neon, with light, color, sharpness and face effects to adjust and save your way.
 
-## Measurements
+<br>
 
-On a Radeon RX 580, at 720p, with a simulated camera:
+<img src="docs/img/caminho-en.webp" alt="Your camera goes into Cam-men, which sends the image to Meet or Discord as a virtual camera" width="100%">
 
-| Feature | Time per frame |
-| --- | --- |
-| Adjustments and filters | 1.3 to 1.6 ms |
-| Green screen | 1.8 ms |
-| Cutout without a green screen | 23 ms |
-| Everything on | 24 ms |
+## Get started
 
-## What is still missing
+1. **[Download](https://github.com/yStaruck/cam-men/releases/latest) and install.**
+2. **In Cam-men,** pick your camera and click **Ligar** (turn on).
+3. **In the meeting,** use the virtual camera, installed under **Usar em reuniões** (Windows 11), or share the **Janela limpa** (clean window).
 
-- Long real calls in Meet, Teams, Discord and OBS.
-- Installing the virtual camera with a button. Today it is a manual step.
-- Digital signature.
-- Without a green screen, loose hair and spread fingers are the weak spot of the cutout.
+## Good to know
 
-## Install
+- The image never leaves your computer, and the camera only turns on when you click **Ligar**.
+- The installer has no digital signature yet, so Windows may show a warning. Check the SHA-256 published with it.
+- In low light the cutout loses precision, and thin parts such as a microphone arm may break up.
+- The person and room in the images are 3D renders.
 
-The installer is per user and needs no administrator. It is **not digitally signed yet**, so check the published SHA-256. The virtual camera (Windows 11) is optional: follow `LEIA-ME.txt` in the `camera-virtual` folder, once, as administrator.
+<br>
 
-While the virtual camera is on, another program running under your Windows account can read or replace its image. Windows does not isolate programs of the same account.
+<div align="center">
 
-## Privacy
+[License agreement](EULA.txt)
 
-The image is processed on your computer, and the app blocks its own connections to the internet. The camera only turns on when you click **Ligar** (Turn on).
+For your voice, meet its pair: **[Vozen](https://github.com/yStaruck/vozen)**
 
-## Availability
-
-Free to use under the [terms](EULA.txt) (in Portuguese). The source code is private. For your voice, see its sibling: [Vozen](https://github.com/yStaruck/vozen).
+</div>
