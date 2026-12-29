@@ -34,7 +34,7 @@
 
 1. **[Download](https://github.com/yStaruck/cam-men/releases/latest) and install.**
 2. **In Cam-men,** pick your camera and click **Ligar** (turn on).
-3. **In the meeting,** use the virtual camera, installed under **Usar em reuniões** (Windows 11), or share the **Janela limpa** (clean window).
+3. **In the meeting,** pick the **Cam-men** camera. Install it once under **Usar em reuniões** (Windows 11); from then on it starts with the app. Or share the **Janela limpa** (clean window).
 
 ## Good to know
 

@@ -34,7 +34,7 @@
 
 1. **[Baixe](https://github.com/yStaruck/cam-men/releases/latest) e instale.**
 2. **No Cam-men,** escolha a câmera e clique em **Ligar**.
-3. **Na reunião,** use a câmera virtual, que você instala em **Usar em reuniões** (Windows 11), ou compartilhe a **Janela limpa**.
+3. **Na reunião,** escolha a câmera **Cam-men**. Instale uma vez em **Usar em reuniões** (Windows 11); depois ela sobe junto com o app. Outra opção: compartilhe a **Janela limpa**.
 
 ## Bom saber
 
